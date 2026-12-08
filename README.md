@@ -4,7 +4,7 @@ An interactive storybook built in p5.js. Walk Humphry across the pages of an old
 
 ![An open book of fortification engravings with a hot air balloon and a gold star hidden on the pages, and Collectibles and Instructions panels below](screenshots/preview.jpg)
 
-**▶ [Play it in your browser](https://magisilitilia.github.io/interactive-experience/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches)** ✏️
+**▶ [Play it in your browser](https://magisilitilia.github.io/interactive-experience/)** · **[View the sketch in the p5.js editor](https://editor.p5js.org/alissa.barendse/sketches/k57nHpST9)**
 
 *Project 2: Interactive Experience · Programming for Digital Media · UCF Digital Media MA · Fall 2026*
 
