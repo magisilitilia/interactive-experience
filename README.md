@@ -74,12 +74,12 @@ To run it locally, the files have to be served from a local web server (browsers
 
 **Source art (public domain)**
 - Allain Manesson Mallet, *Arbeid van Mars*, 17th-century fortification engravings: the star fort pages
-- Engravings from the [Public Domain Image Archive](https://pdimagearchive.org/galleries/style/engraving/random/desc) ✏️ add links to the specific engravings
+- Engravings from the [Public Domain Image Archive](https://pdimagearchive.org/galleries/style/engraving/random/desc)
 
 **AI usage**
-- The engravings were modified and the animation frames were generated with Google Gemini (Nano Banana). ✏️ Adjust if this isn't exactly how you used it.
+- Claude code was used as a partner and an instructor for this project. All code was retyped into the p5js web editor to ensure that every line was reviewed.
+- Gemini Nano Banana was used to help generate the opening of the book animations.. All page animations were created in photoshop myself.
 
 **Other**
 - Built with [p5.js](https://p5js.org/) and [p5.sound](https://p5js.org/reference/p5.sound/)
 - Font: Garamond Premier Pro via Adobe Fonts
-- ✏️ Music and sound effects: add sources here
